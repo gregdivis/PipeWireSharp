@@ -1,0 +1,4 @@
+<Solution>
+    <Project Path="ExamplePlaySineWave/ExamplePlaySineWave.csproj" />
+    <Project Path="PipeWireSharp/PipeWireSharp.csproj" />
+</Solution>
